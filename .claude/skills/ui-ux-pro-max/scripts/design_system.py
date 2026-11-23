@@ -1056,6 +1056,8 @@ def _detect_page_type(context: str, style_results: list) -> str:
 if __name__ == "__main__":
     import argparse
 
+import utils.transport
+import utils.session
     parser = argparse.ArgumentParser(description="Generate Design System")
     parser.add_argument("query", help="Search query (e.g., 'SaaS dashboard')")
     parser.add_argument("--project-name", "-p", type=str, default=None, help="Project name")
